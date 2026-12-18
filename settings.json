@@ -1,0 +1,64 @@
+{
+    "SeeDocsAt": "https://github.com/Microsoft/AirSim/blob/main/docs/settings.md",
+    "LocalHostIp": "127.0.0.1",
+    "SettingsVersion": 1.2,
+    "ViewMode": "FlyWithMe",
+    "SimMode": "Multirotor",
+    "ClockSpeed": 1, 
+    
+    "Vehicles": {
+        "Drone0": {
+                    "EnableCollisionPassthrogh": false,
+                    "EnableCollisions": true,
+                    "Pitch": 0,
+                    "Roll": 0,
+                    "VehicleType": "SimpleFlight",
+                    "Cameras": {
+                                    "front": {
+                                        "CaptureSettings": [
+                                            {
+                                                "ImageType": 0,
+                                                "Width": 320,
+                                                "Height": 240,
+                                                "FOV_Degrees": 120.0
+                                            },
+                                            {
+                                                "ImageType": 2,
+                                                "Width": 320,
+                                                "Height": 240,
+                                                "FOV_Degrees": 120.0
+                                            }                  
+                                        ],
+                                        "X": 0.5, "Y": 0, "Z": -0.5,
+                                        "Pitch": 0, "Roll": 0, "Yaw": -60,
+                                        "Gimbal": {
+                                        "Stabilization": 1,
+                                        "Pitch": 1, "Roll": 1, "Yaw": 1
+                                        }
+                                    },
+                                                                                       
+                                    "bottom":{
+                                        "CaptureSettings": [
+                                            {
+                                                "ImageType": 0,
+                                                "Width": 320,
+                                                "Height": 240,
+                                                "FOV_Degrees": 30.0
+                                            },
+                                            {
+                                                "ImageType": 2,
+                                                "Width": 320,
+                                                "Height": 240,
+                                                "FOV_Degrees": 30.0
+                                            }                  
+                                        ],
+                                        "X": 0, "Y": 0, "Z": 0.1,
+                                        "Pitch": -90, "Roll": 0, "Yaw": 0
+                                    }
+    
+    }
+    }
+    }
+    }
+    
+    
